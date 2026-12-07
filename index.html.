@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DUKE STORE</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#0b1020;color:white}
+header{padding:22px 8%;display:flex;justify-content:space-between;align-items:center;background:#111a30}
+.logo{font-size:26px;font-weight:bold;color:#f5bd45}
+.hero{text-align:center;padding:100px 20px}
+.hero h1{font-size:48px}
+.hero span{color:#f5bd45}
+.hero p{color:#bdc5d5;font-size:18px}
+.btn{display:inline-block;background:#f5bd45;color:#111;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:bold}
+section{padding:45px 8%;text-align:center}
+.card{background:#18233d;padding:30px;border-radius:14px;margin:15px auto;max-width:500px}
+footer{text-align:center;padding:30px;color:#aaa}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">DUKE STORE</div>
+<div>Home | Services | Contact</div>
+</header>
+<div class="hero">
+<h1>Welcome to <span>DUKE STORE</span></h1>
+<p>Your smart destination for digital services.</p>
+<a class="btn" href="#services">Explore Services</a>
+</div>
+<section id="services">
+<h2>What We Offer</h2>
+<div class="card">
+<h3>Digital Services</h3>
+<p>Discover useful online services and solutions.</p>
+</div>
+<div class="card">
+<h3>Customer Support</h3>
+<p>We're here to help you find what you need.</p>
+</div>
+</section>
+<footer>© 2026 DUKE STORE. All rights reserved.</footer>
+</body>
+</html>
